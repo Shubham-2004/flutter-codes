@@ -23,20 +23,8 @@ class FeedbackMediaPicker extends HookConsumerWidget {
             }
           },
      
-         
         ),
-        IconButton(
-          icon: const Icon(Icons.videocam_outlined, size: 20),
-          onPressed: () async {
-            final XFile? pickedVideo = await picker.pickVideo(
-              source: ImageSource.gallery,
-            );
-            if (pickedVideo != null) {
-              feedbackNotifier.addVideos([pickedVideo]);
-            }
-          },
-          
-        ),
+        
       ],
     );
   }
